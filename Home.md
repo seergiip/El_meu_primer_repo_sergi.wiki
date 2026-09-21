@@ -2,8 +2,8 @@
 
 # Index
 
-## [RA1](url)
+## [RA1](https://github.com/seergiip/El_meu_primer_repo_sergi/wiki/RA1)
 ## [RA2](https://github.com/seergiip/El_meu_primer_repo_sergi/wiki/RA2)
-## [RA3](url)
-## [RA4](url)
-## [RA5](url)
+## [RA3](https://github.com/seergiip/El_meu_primer_repo_sergi/wiki/RA3)
+## [RA4](https://github.com/seergiip/El_meu_primer_repo_sergi/wiki/RA4)
+## [RA5](https://github.com/seergiip/El_meu_primer_repo_sergi/wiki/RA5)
