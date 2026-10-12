@@ -25,3 +25,9 @@ services:
 I per últim, donar permisos a la carpeta `html`:
 
 `sudo chown -R your_username:your_username /path/to/directory`
+
+## Instalation of Docker
+Fem l'instal·lació de docker seguin els pasos de: https://docs.docker.com/engine/install/ubuntu/
+
+Verificació de que la instal·lació és la correcta:
+<img width="645" height="175" alt="{CA7F8216-7285-484B-A5C8-80487CE84541}" src="https://github.com/user-attachments/assets/2ffdbf0a-4d30-4f50-a7d3-d3937b09efd7" />
